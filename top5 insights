@@ -1,0 +1,31 @@
+TOP 5 CUSTOMER CHURN INSIGHTS
+
+1. Overall Churn Rate:
+26.536987079369588 %
+
+2. Churn Rate by Contract:
+Contract
+Month-to-month    42.709677
+One year          11.269518
+Two year           2.831858
+Name: ChurnEncoded, dtype: float64
+
+3. Average Monthly Charges by Churn:
+Churn
+No     61.265124
+Yes    74.441332
+Name: MonthlyCharges, dtype: float64
+
+4. Average Tenure by Churn:
+Churn
+No     37.569965
+Yes    17.979133
+Name: tenure, dtype: float64
+
+5. Churn Rate by Tenure Group:
+TenureGroup
+0–12 months     47.438243
+13–24 months    28.710938
+25–48 months    20.388959
+49+ months       9.513176
+Name: ChurnEncoded, dtype: float64
