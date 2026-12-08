@@ -1,0 +1,71 @@
+TOP NETFLIX DATA ANALYSIS INSIGHTS
+
+1. Content Type Distribution:
+types     content
+Movie      6131
+TV Show    2676
+Name: count, dtype: int64
+
+2. Top 5 Countries:
+country          contents
+United States     3690
+India             1046
+United Kingdom     806
+Canada             445
+France             393
+Name: count, dtype: int64
+
+3. Top 10 Genres:
+genres                    contents
+International Movies        2752
+Dramas                      2427
+Comedies                    1674
+International TV Shows      1351
+Documentaries                869
+Action & Adventure           859
+TV Dramas                    763
+Independent Movies           756
+Children & Family Movies     641
+Romantic Movies              616
+Name: count, dtype: int64
+
+4. Content by Release Decade:
+decade   content
+1920       1
+1940      15
+1950      11
+1960      25
+1970      70
+1980     129
+1990     274
+2000     810
+2010    5927
+2020    1545
+Name: count, dtype: int64
+
+5. Most Common Release Year:
+year    releases
+2018    1147
+2017    1032
+2019    1030
+2020     953
+2016     902
+Name: count, dtype: int64
+
+6. Content Added by Year:
+year     content
+2008.0       2
+2009.0       2
+2010.0       1
+2011.0      13
+2012.0       3
+2013.0      11
+2014.0      24
+2015.0      82
+2016.0     429
+2017.0    1188
+2018.0    1649
+2019.0    2016
+2020.0    1879
+2021.0    1498
+dtype: int64
